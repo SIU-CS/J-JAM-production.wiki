@@ -1,5 +1,5 @@
 #M-HAP : Mental Health App
-###by J-JAM
+by J-JAM
 
 ##What is M-HAP?
 
