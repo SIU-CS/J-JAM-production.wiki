@@ -1,1 +1,1 @@
-James Pelikan, Jessica Conner-Strunk, Ayush Kohli, Mark Goldberg
+J-JAM is: James Pelikan, Jessica Conner-Strunk, Ayush Kohli, Mark Goldberg
