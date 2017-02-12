@@ -1,3 +1,4 @@
+![Meeting 1 Image](https://drive.google.com/file/d/0ByVVR_l_qxkEVGJHbWdzMUgySEE/view?usp=drivesdk)
 Meeting 1 : (02/12/17)
 
 Overview:
