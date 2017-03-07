@@ -25,26 +25,26 @@ Talked about sprint 1 and what could be done better
 
 ###Went well:
 
-Jessica: Met every week
-Mark: Completed majority of sprint issues
-James: Combining peoples code done well
-Ayush: Had a very basic product done in short amount of time
+- Jessica: Met every week
+- Mark: Completed majority of sprint issues
+- James: Combining peoples code done well
+- Ayush: Had a very basic product done in short amount of time
 
 ###Wrong
 
-Jessica: Jessica could not contribute enough
-Mark: Lack of documentation
-James: Lack of communication in regards of people getting stuff done(TEAM STATUS)
-Ayush: Did not consistently check up on people and help
+- Jessica: Jessica could not contribute enough
+- Mark: Lack of documentation
+- James: Lack of communication in regards of people getting stuff done(TEAM STATUS)
+- Ayush: Did not consistently check up on people and help
 
 ###Actions
 
-Jessica: Jessica would like to step up and make herself available to the team
-Mark: Putting in comments like TODO
-James: More active in letting others know whats going on (more available on slack)
-Ayush: Start early, make regular commits
+- Jessica: Jessica would like to step up and make herself available to the team
+- Mark: Putting in comments like TODO
+- James: More active in letting others know whats going on (more available on slack)
+- Ayush: Start early, make regular commits
 
 ### WHAT WE ARE GOING TO DO
-1. Whenever someone pings channel, everyone react with emoji
-2. Write more comments (if not pep8 style) and add TODO at top on python file above the libraries
-3. A message from entire team about where they are at every 2 days starting 03/07/2017
+- Whenever someone pings channel, everyone react with emoji
+- Write more comments (if not pep8 style) and add TODO at top on python file above the libraries
+- A message from entire team about where they are at every 2 days starting 03/07/2017
