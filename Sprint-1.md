@@ -21,23 +21,23 @@ Meeting 4: (03/05/2017)
 
 Talked about sprint 1 and what could be done better
 
-Sprint 1 Retrospective (03/07/2017)
+##Sprint 1 Retrospective (03/07/2017)
 
-##Went well:
+###Went well:
 
 Jessica: Met every week
 Mark: Completed majority of sprint issues
 James: Combining peoples code done well
 Ayush: Had a very basic product done in short amount of time
 
-##Wrong
+###Wrong
 
 Jessica: Jessica could not contribute enough
 Mark: Lack of documentation
 James: Lack of communication in regards of people getting stuff done(TEAM STATUS)
 Ayush: Did not consistently check up on people and help
 
-##Actions
+###Actions
 
 Jessica: Jessica would like to step up and make herself available to the team
 Mark: Putting in comments like TODO
