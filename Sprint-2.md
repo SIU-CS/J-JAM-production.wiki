@@ -12,12 +12,15 @@ Ayush: Will work on settings page
 Mark: Will work on data related things (Scoring,visualization) 
 Jessica: Will work on links and making the blog look nice
 
+Meeting 6: (03/13/27)
 
-Meeting 6: (03/26/17)
+Met online to discuss whats happening and progress.
+
+Meeting 7: (03/26/17)
 
 Met in person in the library
 
-![Meeting 6 Image](https://drive.google.com/open?id=0B78Erz_8GH9KUUhmNzlzUW1RWmc)
+![Meeting 6 Image](https://lh5.googleusercontent.com/8GK8eBNjgwBAKEDJsBJGx6hpvlArPoS-_Bo6y6u7lo-vsDyNiXVHR9QCMZGVzFS7VnUUBYsz=w1910-h969-rw)
 
 - Ayush got half cooked settings page done
 - Mark got sentiment scores and is currently working on graphs
