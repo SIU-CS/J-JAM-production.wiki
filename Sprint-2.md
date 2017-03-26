@@ -7,10 +7,10 @@ Time beginning: 13:11 - 13:31
 - Everyone has an understanding of tools and technologies(no need to worry about firing up serving, migrating database etc)
 - Everyone has seen the app run and knows areas to improve on
 
-James: Will work on url fixing
-Ayush: Will work on settings page
-Mark: Will work on data related things (Scoring,visualization) 
-Jessica: Will work on links and making the blog look nice
+1. James: Will work on url fixing
+2. Ayush: Will work on settings page
+3. Mark: Will work on data related things (Scoring,visualization) 
+4. Jessica: Will work on links and making the blog look nice
 
 Meeting 6: (03/13/27)
 
