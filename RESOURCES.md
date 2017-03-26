@@ -5,3 +5,5 @@
 [Bootstrap tutorial](https://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
 
 [Django chart packages](https://djangopackages.org/grids/g/charts/)
+
+[URLs in Django](https://docs.djangoproject.com/en/1.10/topics/http/urls/)
