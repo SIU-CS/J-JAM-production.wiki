@@ -14,7 +14,7 @@ Time beginning: 13:11 - 13:31
 
 Meeting 6: (03/13/27)
 
-Met online to discuss whats happening and progress.
+Met online to discuss whats happening and progress. All are taking it light since it is spring break.
 
 Meeting 7: (03/26/17)
 
