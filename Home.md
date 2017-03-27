@@ -4,7 +4,7 @@ by J-JAM
 
   
 
-# #What is M-HAP?
+# What is M-HAP?
 
 M-HAP is a personalized blogging application that allows you to track your mental health. Automated mental health analysis gives you instant feedback on your state of mind, and you can expect affirmation and mental health resources from a friendly bot. You can also trust M-HAP to keep your secrets, secret - everything you tell us is entirely confidential by default.
 
