@@ -20,7 +20,7 @@ Meeting 7: (03/26/17)
 
 Met in person in the library
 
-![Meeting 6 Image](https://lh5.googleusercontent.com/8GK8eBNjgwBAKEDJsBJGx6hpvlArPoS-_Bo6y6u7lo-vsDyNiXVHR9QCMZGVzFS7VnUUBYsz=w1910-h969-rw)
+![Meeting 6 Image](https://drive.google.com/uc?id=0B78Erz_8GH9KVk1IdTB6ajFCeFk)
 
 - Ayush got half cooked settings page done
 - Mark got sentiment scores and is currently working on graphs
