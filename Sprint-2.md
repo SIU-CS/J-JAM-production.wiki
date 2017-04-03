@@ -34,10 +34,10 @@ We are on track for sprint 2 :smile_cat:
 Meeting 8 (April 2, 2017)
 Met in person in library
 
--Ayush got settings page made, cron job, worked on bootstrap
--Mark did the sentiment analysis and data visualition
--James got the quote update on the home page and fixed the broken blog
--Jessica got the navigation bar working on all pages of the site and working with the updates the other team members made
+- Ayush got settings page made, cron job, worked on bootstrap
+- Mark did the sentiment analysis and data visualition
+- James got the quote update on the home page and fixed the broken blog
+- Jessica got the navigation bar working on all pages of the site and working with the updates the other team members made
 
--Everyone worked on making master branch have all of the changes made the team members
+- Everyone worked on making master branch have all of the changes made the team members
 
