@@ -25,9 +25,19 @@ Met in person in the library
 - Ayush got half cooked settings page done
 - Mark got sentiment scores and is currently working on graphs
 - James has a VM now :smile:  and is currently working on getting latest page
-- Jessica got familiar with html and bootstrap and is working on hard coded urls
+- Jessica got familiar with html and bootstrap and is working on hard coded URLs
 
 -Ayush and James have been discussing cron jobs with python to update the quote
  
 We are on track for sprint 2 :smile_cat: 
+
+Meeting 8 (April 2, 2017)
+Met in person in library
+
+-Ayush got settings page made, cron job, worked on bootstrap
+-Mark 
+-James got the quote update working, fix app
+-Jessica got the navigation bar working on all pages of the site and working with the updates the other team members made
+
+-everyone worked on making master branch have all of the changes made the team members
 
