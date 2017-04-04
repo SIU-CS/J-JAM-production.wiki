@@ -41,3 +41,4 @@ Met in person in library
 
 - Everyone worked on making master branch have all of the changes made the team members
 
+![Meeting 8 Image](https://drive.google.com/uc?id=0B78Erz_8GH9KVk1IdTB6ajFCeFk)
