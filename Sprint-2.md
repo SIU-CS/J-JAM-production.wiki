@@ -40,5 +40,3 @@ Met in person in library
 - Jessica got the navigation bar working on all pages of the site and working with the updates the other team members made
 
 - Everyone worked on making master branch have all of the changes made the team members
-
-![Meeting 8 Image](https://drive.google.com/open?id=0B7BzqKLf5DVgS0pzVUh0a2h3YXc)
