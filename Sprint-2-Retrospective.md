@@ -21,4 +21,9 @@
 - Standardize and clean up the UI over the next week
 - Start work earlier, not later
 - Use more contextual, informative comments
+- Conform closely to the PEP8 coding style
 
+## Sprint 3 Preview
+- Bot page, interactions, and suggestions
+- Django App Notifications
+- Mental Health Visual Interactivity
