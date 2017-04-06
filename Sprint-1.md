@@ -1,4 +1,4 @@
-![Meeting 1 Image](http://i.imgur.com/EEdS467.jpg)
+
 
 Meeting 1 : (02/12/17)
 
