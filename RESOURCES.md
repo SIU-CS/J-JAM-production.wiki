@@ -7,3 +7,5 @@
 [Django chart packages](https://djangopackages.org/grids/g/charts/)
 
 [URLs in Django](https://docs.djangoproject.com/en/1.10/topics/http/urls/)
+
+[Django messages](https://simpleisbetterthancomplex.com/tips/2016/09/06/django-tip-14-messages-framework.html)
