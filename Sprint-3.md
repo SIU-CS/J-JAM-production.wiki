@@ -10,3 +10,20 @@ For the time being none of us see any issues in completing sprint 3
 - Ayush: Started researching ajax chat and how to go about implementing that. Mark and James also added their thoughts.
 
 For the meanwhile, everyone will try to get their respective parts done and try to work on ajax chat together.
+
+Meeting 10 : 
+
+Jessica should fill this out
+
+Meeting 11 : (05/02/17)
+
+We met in the classroom.
+
+- Ayush: Started working with James on figuring out bot logic
+- Mark: Did a lot of the QA, checked out Jessica changes and fixed up page suggestions
+- James: Started cleaning up bot UI and planned more changed to make with Ayush
+- Jessica: Got the entire UI, consistency for the app done.
+
+James later fixed up his changes and Mark got everything stitched together while Ayush just chilled.
+
+We presented the app. It went well. Everyone in our group learnt something about themselves,something about teamwork and most importantly the technical skills themselves.
